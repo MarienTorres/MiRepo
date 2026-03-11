@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos esenciales -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/login.css">
+
+</head>
+<body>
+
+  <!-- Contenedor principal -->
+  <main>
+    
+    <section class="seccion activa login-section">
+      <h1 class="titulo-login">EliteApp</h1>
+
+      <!-- Formulario de login -->
+       
+      <form id="loginForm">
+        <div class="campo">
+        <label>Usuario</label>
+        <input type="text" placeholder="Ingrese su usuario">
+        </div>
+
+        <div class="campo">
+        <label>Contraseña</label>
+        <input type="password" placeholder="Ingrese su contraseña">
+        </div>
+
+        <button type="submit">Ingresar</button>
+
+        <p class="link">¿Olvidaste tu contraseña?</p>
+
+        <!-- Mensaje de error -->
+        <p id="loginMensaje" class="error"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Script de login -->
+  <script src="../js/login.js"></script>
+</body>
+</html>

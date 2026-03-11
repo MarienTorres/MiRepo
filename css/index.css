@@ -1,0 +1,45 @@
+/* ========== index.css ========== */
+/* Estilos específicos para index.html */
+
+.seccion {
+  display: none;
+  padding: 30px 20px;
+  background-color: #F7F7F7;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  margin: 40px auto;
+  max-width: 900px;
+  transition: all 0.3s ease;
+}
+
+.seccion.activa {
+  display: block;
+}
+
+.seccion:hover {
+  transform: translateY(-5px);
+}
+
+main h1 {  
+  font-family: 'Arial', sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #4A4A4A; /* Gris oscuro, elegante y fácil de leer */
+  text-align: center; /* Centra el texto */
+  margin-top: 50px;
+}
+
+
+main h1::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: #D6B8A2;
+  border-radius: 2px;
+}
+
+main p {
+  text-align: center;
+}

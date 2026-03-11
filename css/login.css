@@ -1,0 +1,82 @@
+body{
+font-family: Arial, sans-serif;
+background:#F7F7F7;
+margin:0;
+color:#2C2C2C;
+}
+
+.login-section{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+height:100vh;
+}
+
+form{
+background:#FFFFFF;
+padding:40px;
+border-radius:12px;
+width:320px;
+border:1px solid #E0E0E0;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.titulo-login{
+.titulo-login{
+margin-bottom:20px;
+font-weight:600;
+color:#4A4A4A;
+}
+}
+
+.campo{
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom:15px;
+}
+.campo label{
+width:90px;
+font-size:16px;
+color:#555;
+}
+
+.campo input{
+flex:1;
+padding:8px;
+border:1px solid #E0E0E0;
+border-radius:6px;
+}
+
+input:focus{
+border-color:#D6B8A2;
+outline:none;
+}
+
+button{
+width:100%;
+padding:16px;
+background:#D6B8A2;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-weight:500;
+}
+
+button:hover{
+background:#C9A58C;
+}
+
+.link{
+font-size:12px;
+color:#aaa;
+text-align: center;
+text-decoration: underline;
+cursor:pointer;
+}
+
+#mensaje{
+margin-top:10px;
+}

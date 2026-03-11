@@ -1,0 +1,88 @@
+/* ========== servicios.css ========== */
+/* Estilos exclusivos para servicios.html */
+
+main.seccion {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main.seccion h1 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+main.seccion h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #D6B8A2;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.servicios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.columna {
+  flex: 1;
+  min-width: 300px;
+}
+
+.servicio-box {
+  background-color: #fff;
+  border-left: 4px solid #111;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.servicio-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-left-color: #D6B8A2;
+}
+
+.servicio-box h2 {
+  color: #222;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.servicio-box:hover h2 {
+  color: #D6B8A2;
+}
+
+.servicio-box p {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.servicio-box ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #555;
+}
+
+/* Responsive para servicios */
+@media (max-width: 768px) {
+  .servicios-grid {
+    flex-direction: column;
+  }
+
+  .columna {
+    min-width: 100%;
+  }
+}
+
+
